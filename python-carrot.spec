@@ -2,7 +2,7 @@
 
 Name:           python-%{module}
 Version:        0.10.7
-Release:        2
+Release:        3
 Url:            https://github.com/ask/carrot/
 Summary:        AMQP Messaging Framework for Python
 License:        BSD
